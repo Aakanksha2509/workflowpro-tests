@@ -1,0 +1,5 @@
+wait_for_element(login_button)
+enter_text(username_field, "user")
+enter_text(password_field, "pass")
+click(login_button)
+assert_element_visible(dashboard)
