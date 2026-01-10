@@ -1,0 +1,1 @@
+pytest tests/ --junitxml=reports/junit.xml
